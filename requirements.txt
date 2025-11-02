@@ -1,0 +1,9 @@
+# necessary libraries
+pandas
+numpy
+matplotlib
+seaborn
+plotly
+scipy
+openpyxl
+ipykernel
