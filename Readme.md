@@ -1,81 +1,184 @@
-# “Air Pollution Trends and Health Risk Analysis in Pakistan”
+🌍 Pakistan & Global Air Pollution Analysis (2023)
+📘 Overview
 
-(Comparative analysis with global cities)
+This project presents an in-depth Exploratory Data Analysis (EDA) of global air quality data — with a special focus on Pakistan.
+Using PM2.5 measurements (fine particulate matter), this study identifies patterns, trends, and disparities in air pollution levels across different regions and months of 2023.
 
-## Introduction
+The project follows the four pillars of data analysis —
+Composition, Distribution, Comparison, and Relationship — to generate actionable insights.
 
-Air pollution is a significant environmental issue that affects the health and well-being of populations worldwide. In Pakistan, rapid urbanization, industrialization, and vehicular emissions have contributed to deteriorating air quality. This study aims to analyze air pollution trends in major Pakistani cities and compare them with global cities to understand the extent of the problem and its health implications.
+🎯 Project Objectives
 
-### Objectives
+To analyze global air pollution trends and highlight Pakistan’s specific status.
 
-1. To analyze air pollution trends in major Pakistani cities over the past decade.
-2. To compare air pollution levels in Pakistani cities with selected global cities.
-3. To assess the health risks associated with air pollution in Pakistan.
-4. To provide recommendations for mitigating air pollution and improving public health.
-5. To raise awareness about the impact of air pollution on health among the general public and policymakers.
-6. To explore the socio-economic factors contributing to air pollution in Pakistan.
-7. To evaluate the effectiveness of existing air quality regulations and policies in Pakistan.
+To identify seasonal and geographical variations in air quality.
 
-### Methodology
+To compare Pakistan’s PM2.5 averages with global and WHO standards.
 
-## Installation by creating a python virtual environment
+To visualize and summarize results in a clear, professional PDF report.
 
-To setup the environment for this project, follow these steps:
+🧰 Tech Stack & Tools
+Category	Tools & Libraries
+Programming	Python (3.10+)
+Data Handling	Pandas, NumPy
+Visualization	Matplotlib, Seaborn
+Documentation	Markdown, Jupyter Notebook
+Reporting	ReportLab
+Environment	Jupyter Notebook (.ipynb) / VS Code
+Version Control	Git, GitHub
+📂 Dataset Description
 
-```bash
-# Step 1: Create a virtual environment
+Dataset Name: AirQuality_Dataset.csv
+Source: Public dataset (air quality by city, 2023)
+Key Columns:
+
+Column	Description
+Country	Name of the country
+City	City name
+2023	Annual average PM2.5 level (µg/m³)
+Jan–Dec	Monthly PM2.5 averages for 2023
+Latitude / Longitude	City coordinates (for mapping & geospatial analysis)
+🧮 Methodology
+
+The analysis is divided into four key pillars:
+
+1️⃣ Composition Analysis
+
+Understanding the structure of the dataset
+
+Checking missing values, data types, and overall shape
+
+Visualizing proportion of cities per country
+
+Exploring PM2.5 concentration range
+
+2️⃣ Distribution Analysis
+
+Histogram and KDE plots for global and Pakistan-specific PM2.5
+
+Boxplots to identify outliers and skewness
+
+Statistical measures: mean, median, standard deviation
+
+Seasonal variation analysis (monthly average PM2.5 trends)
+
+3️⃣ Comparison Analysis
+
+Pakistan vs Global averages
+
+Top 15 most polluted countries with Pakistan highlighted
+
+Seasonal and annual comparisons
+
+Benchmarking with WHO guideline (5 µg/m³)
+
+4️⃣ Relationship Analysis
+
+Correlation heatmaps between months
+
+Scatter plots showing relationships between regional trends
+
+Identifying seasonal dependencies
+
+📈 Key Insights
+
+- 🇵🇰 Pakistan’s average PM2.5: ≈ 70 µg/m³, far above the WHO guideline (5 µg/m³).
+
+- 🌍 Global mean: ≈ 32 µg/m³ — Pakistan ranks among the most polluted nations.
+
+- ❄️ Winter months (Nov–Dec) show the highest PM2.5 levels, linked to industrial heating and low wind circulation.
+
+- 🌤️ Summer months (Jun–Aug) exhibit lower pollution levels.
+
+- 🏙️ Lahore and Karachi are among the most polluted cities, while Abbottabad shows comparatively better air quality.
+
+📊 Visualizations Included
+
+- 📍 Global & Pakistan PM2.5 distribution (Histogram + KDE)
+
+- 🗺️ Top 15 most polluted countries (Bar chart)
+
+- 📆 Monthly PM2.5 trend (Line chart)
+
+- 📦 Boxplots of country-wise pollution levels
+
+- 🌡️ Seasonal and cumulative pollution trends
+
+- 🧮 WHO Air Quality Category comparison
+
+🧾 Final PDF Report
+
+A complete professional summary report was generated using the ReportLab library:
+File: Pakistan_Air_Quality_Analysis_2023.pdf
+
+The report includes:
+
+- Executive summary
+
+- Key findings (Pakistan vs Global)
+
+- Seasonal patterns
+
+- City-wise analysis
+
+Recommendations
+
+🧠 Key Recommendations
+
+1. Implement emission control policies during high-pollution months (Nov–Jan).
+
+2. Expand real-time monitoring networks across major Pakistani cities.
+
+3.Encourage renewable energy usage to reduce industrial and vehicular emissions.
+
+4. Increase public awareness on the impact of air quality on health.
+
+🚀 How to Run This Project
+Step 1 — Clone the Repository
+git clone https://github.com/Qazi-Hassan/Air-Pollution-Analysis.git
+cd Air-Pollution-Analysis
+
+Step 2 — Create Virtual Environment
 python -m venv air_pollution_env
-# Step 2: Activate the virtual environment
-# On Windows
-air_pollution_env\Scripts\activate
-# On macOS/Linux
-source air_pollution_env/bin/activate
-```
+air_pollution_env\Scripts\activate   # For Windows
+source air_pollution_env/bin/activate  # For Mac/Linux
 
-## Step 3: Install required packages
-
-You can install the necessary packages by either running the following command directly or by creating a `requirements.txt` file and installing from it.
-Create a `requirements.txt` file and adding the following content:
-
-```bash
-pandas
-numpy
-matplotlib
-seaborn
-scipy
-plotly
-openpyxl
-ipykernel
-```
-
-or install them directly using pip:
-
-```bash
-
+Step 3 — Install Dependencies
 pip install -r requirements.txt
-```
 
-### Data Collection and Analysis
+Step 4 — Launch Jupyter Notebook
+jupyter notebook
 
-1. Data Collection: Gather air quality data (PM2.5, PM10, NO2, SO2, CO, O3) from government agencies, environmental organizations, and international databases for Pakistani cities (e.g., Karachi, Lahore, Islamabad) and selected global cities (e.g., Beijing, Delhi, New York).
-2. Data Analysis: Use statistical tools to analyze trends in air pollution levels over the past decade. Compare the data between Pakistani cities and global cities to identify similarities and differences.
-3. Health Risk Assessment: Review epidemiological studies and health records to assess the health risks associated with air pollution in Pakistan. Calculate the burden of disease attributable to air pollution.
-4. Socio-economic Analysis: Examine the socio-economic factors contributing to air pollution, such as industrial activities, transportation, and urbanization.
-5. Policy Evaluation: Analyze existing air quality regulations and policies in Pakistan to evaluate their effectiveness in controlling air pollution.
-6. Recommendations: Based on the findings, develop recommendations for policymakers to mitigate air pollution and improve public health.
-7. Awareness Campaign: Design an awareness campaign to educate the public about the health impacts of air pollution and promote actions to reduce exposure.
-8. Reporting: Compile the findings into a comprehensive report and disseminate it to relevant stakeholders, including government agencies, NGOs, and the general public.
+Step 5 — Open and Run Notebook
 
-### Expected Outcomes
+Open the notebook file (e.g., Air_Pollution_Analysis.ipynb)
+Run all cells sequentially to reproduce results and visualizations.
 
-1. A detailed analysis of air pollution trends in major Pakistani cities.
-2. A comparative assessment of air pollution levels between Pakistani cities and global cities.
-3. An evaluation of the health risks associated with air pollution in Pakistan.
-4. Recommendations for mitigating air pollution and improving public health.
-5. Increased awareness among the public and policymakers about the impact of air pollution on health.
-6. Identification of socio-economic factors contributing to air pollution in Pakistan.
-7. An assessment of the effectiveness of existing air quality regulations and policies in Pakistan.
+📘 Folder Structure
+Air-Pollution-Analysis/
+│
+├── AirQuality_Dataset.csv
+├── Air_Pollution_Analysis.ipynb
+├── Pakistan_Air_Quality_Analysis_2023.pdf
+├── requirements.txt
+└── README.md
 
-### Conclusion
+🧩 Future Work
 
-This study aims to provide a comprehensive understanding of air pollution trends in Pakistan and their health implications. By comparing these trends with global cities, we can identify key areas for intervention and policy development. The findings will serve as a valuable resource for policymakers, researchers, and the public to address the pressing issue of air pollution and its impact on health in Pakistan.
+- Integration with real-time API data (e.g., OpenAQ)
+
+- Building an interactive dashboard using Plotly Dash or Power BI
+
+- Applying forecasting models (ARIMA, LSTM) to predict air quality trends
+
+💻 Author
+
+👤 Qazi Hassan
+Data Analyst | Python Developer | Environmental Data Enthusiast
+📧 [your email or LinkedIn link]
+🔗 GitHub Repository →
+
+🏷️ Hashtags
+
+#DataAnalysis #Python #AirQuality #EDA #Pakistan #Visualization #ClimateData #ReportLab #Matplotlib #Seaborn #GitHubProjects #DataScience
+
