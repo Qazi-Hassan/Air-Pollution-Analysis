@@ -9,13 +9,13 @@ Composition, Distribution, Comparison, and Relationship — to generate actionab
 
 🎯 Project Objectives
 
-To analyze global air pollution trends and highlight Pakistan’s specific status.
+- To analyze global air pollution trends and highlight Pakistan’s specific status.
 
-To identify seasonal and geographical variations in air quality.
+- To identify seasonal and geographical variations in air quality.
 
-To compare Pakistan’s PM2.5 averages with global and WHO standards.
+- To compare Pakistan’s PM2.5 averages with global and WHO standards.
 
-To visualize and summarize results in a clear, professional PDF report.
+- To visualize and summarize results in a clear, professional PDF report.
 
 🧰 Tech Stack & Tools
 Category	Tools & Libraries
@@ -44,41 +44,41 @@ The analysis is divided into four key pillars:
 
 1️⃣ Composition Analysis
 
-Understanding the structure of the dataset
+- Understanding the structure of the dataset
 
-Checking missing values, data types, and overall shape
+- Checking missing values, data types, and overall shape
 
-Visualizing proportion of cities per country
+- Visualizing proportion of cities per country
 
-Exploring PM2.5 concentration range
+- Exploring PM2.5 concentration range
 
 2️⃣ Distribution Analysis
 
-Histogram and KDE plots for global and Pakistan-specific PM2.5
+- Histogram and KDE plots for global and Pakistan-specific PM2.5
 
-Boxplots to identify outliers and skewness
+- Boxplots to identify outliers and skewness
 
-Statistical measures: mean, median, standard deviation
+- Statistical measures: mean, median, standard deviation
 
-Seasonal variation analysis (monthly average PM2.5 trends)
+- Seasonal variation analysis (monthly average PM2.5 trends)
 
 3️⃣ Comparison Analysis
 
-Pakistan vs Global averages
+- Pakistan vs Global averages
 
-Top 15 most polluted countries with Pakistan highlighted
+- Top 15 most polluted countries with Pakistan highlighted
 
-Seasonal and annual comparisons
+- Seasonal and annual comparisons
 
-Benchmarking with WHO guideline (5 µg/m³)
+- Benchmarking with WHO guideline (5 µg/m³)
 
 4️⃣ Relationship Analysis
 
-Correlation heatmaps between months
+- Correlation heatmaps between months
 
-Scatter plots showing relationships between regional trends
+- Scatter plots showing relationships between regional trends
 
-Identifying seasonal dependencies
+- Identifying seasonal dependencies
 
 📈 Key Insights
 
